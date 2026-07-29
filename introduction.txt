@@ -1,0 +1,5 @@
+Name: Ella Venice N. Herrera
+Course & Section: BSDSA 2
+Student Number: 25-2815
+Hello! This is my first GitHub repository.
+I am learning how to use GitHub for version control.
